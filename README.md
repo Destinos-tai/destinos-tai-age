@@ -56,7 +56,7 @@ Este proyecto crece gracias a lo que aportamos entre todos. Para proteger tu ano
 
 * 📧 **Correo de contacto:** `destinos-tai@proton.me`
 
-Puedes escribir desde una cuenta secundaria o un correo temporal si lo prefieres. Solo dinos el **ministerio u organismo** y los datos que conozcas (niveles, complementos específicos, días de teletrabajo, horarios, ambiente o funcionamiento del día a día) y nos encargamos de redactarlo y subirlo sin rastro alguno.
+> Puedes escribir desde una cuenta secundaria o un correo temporal si lo prefieres. Solo dinos el **ministerio u organismo** y los datos que conozcas (niveles, complementos específicos, días de teletrabajo, horarios o funcionamiento del día a día) y nos encargamos de redactarlo y subirlo sin rastro alguno.
 ---
 
 ## 🙌 Gracias
