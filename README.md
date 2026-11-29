@@ -50,14 +50,13 @@ Toda la documentación está organizada en la **[Wiki del repositorio](https://g
 
 ---
 
-## 🤝 Cómo colaborar (de forma anónima o abierta)
+## 🤝 Cómo colaborar (100 % anónimo)
 
-Este proyecto crece gracias a lo que aportamos entre todos. Si tienes datos de tu destino actual, de charlas informativas o de compañeros de promociones anteriores, puedes contribuir de varias formas:
+Este proyecto crece gracias a lo que aportamos entre todos. Para proteger tu anonimato y evitar cualquier vinculación con tu perfil público, **toda la información se recibe de forma confidencial por correo electrónico** antes de integrarse en la wiki:
 
-1. **Abriendo una Issue (recomendado):** Ve a la pestaña **[Issues](https://github.com/Destinos-tai/destinos-tai-age/issues)**, pulsa en *New issue* y pega la información del ministerio/organismo. Puedes usar una cuenta secundaria de GitHub si prefieres mantener tu anonimato.
-2. **Pull Request:** Si te manejas con Git, puedes hacer un *fork* del repositorio, añadir o actualizar las fichas en Markdown y enviar tu PR.
-3. **📧 Correo de contacto:** `destinos-tai@proton.me`
+* 📧 **Correo de contacto:** `destinos-tai@proton.me`
 
+Puedes escribir desde una cuenta secundaria o un correo temporal si lo prefieres. Solo dinos el **ministerio u organismo** y los datos que conozcas (niveles, complementos específicos, días de teletrabajo, horarios, ambiente o funcionamiento del día a día) y nos encargamos de redactarlo y subirlo sin rastro alguno.
 ---
 
 ## 🙌 Gracias
